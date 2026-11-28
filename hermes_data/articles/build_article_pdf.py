@@ -79,12 +79,29 @@ TEST_SET = {ord(c) for t in all_texts for c in t if ord(c) > 127}
 print("non-ASCII charset size:", len(TEST_SET))
 
 FONT = None
+SYM = None          # 表情符号回退字体名（仅用于主字体缺字形的字符）
+MISSING = set()     # 主字体缺失、由 SYM 渲染的字符
+SYM_PATH = "/usr/share/fonts/truetype/noto/NotoSansSymbols2-Regular.ttf"
 CANDIDATES = [
     "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc",
     "/usr/share/fonts/truetype/wqy/wqy-microhei.ttc",
     "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
     "/usr/share/fonts/truetype/arphic/uming.ttc",
 ]
+
+
+def _sym_cmap():
+    """注册符号回退字体并返回其 cmap（失败返回空 dict）。"""
+    if not os.path.exists(SYM_PATH):
+        return None, {}
+    try:
+        pdfmetrics.registerFont(TTFont("SYMFB", SYM_PATH))
+        _c = getattr(pdfmetrics.getFont("SYMFB").face, "charToGlyph", {}) or {}
+        return "SYMFB", _c
+    except Exception:
+        return None, {}
+
+
 for _i, _p in enumerate(CANDIDATES):
     if not os.path.exists(_p):
         continue
@@ -94,6 +111,14 @@ for _i, _p in enumerate(CANDIDATES):
         _cmap = getattr(pdfmetrics.getFont(_name).face, "charToGlyph", {}) or {}
         _missing = sorted(chr(c) for c in TEST_SET if c not in _cmap)
         if _missing:
+            # 少量表情/符号缺字形 → 回退到 Noto Sans Symbols2（2026-11-28）
+            _sname, _scmap = _sym_cmap()
+            if _sname:
+                _still = [c for c in _missing if ord(c) not in _scmap]
+                if not _still:
+                    FONT, SYM, MISSING = _name, _sname, set(_missing)
+                    print(f"[font] OK {_p} (CJK) + {SYM_PATH} (fallback: {''.join(_missing)})")
+                    break
             print(f"[font] skip {_p}: missing {''.join(_missing)[:50]}")
             continue
         FONT = _name
@@ -104,6 +129,15 @@ for _i, _p in enumerate(CANDIDATES):
 if not FONT:
     print("PDF_FONT_FAIL")
     sys.exit(3)
+
+
+def esc(t):
+    """HTML 转义；主字体缺失的字符用符号字体 inline 包裹。"""
+    s = html.escape(t)
+    for _ch in MISSING:
+        if _ch in s:
+            s = s.replace(_ch, f'<font name="{SYM}">{_ch}</font>')
+    return s
 
 # ---------------- 样式与文档 ----------------
 TITLE = ParagraphStyle("t", fontName=FONT, fontSize=17, leading=24, alignment=1,
@@ -124,11 +158,11 @@ NOTE = ParagraphStyle("n", fontName=FONT, fontSize=8.5, leading=13,
 story = []
 for kind, text in blocks:
     if kind == "title":
-        story.append(Paragraph(html.escape(text), TITLE))
+        story.append(Paragraph(esc(text), TITLE))
     elif kind == "head":
-        story.append(Paragraph(html.escape(text), HEAD))
+        story.append(Paragraph(esc(text), HEAD))
     elif kind == "sub":
-        story.append(Paragraph(html.escape(text), SUB))
+        story.append(Paragraph(esc(text), SUB))
     elif kind == "img":
         _ipath = text if os.path.isabs(text) else os.path.join(os.path.dirname(os.path.abspath(SRC)), text)
         if os.path.exists(_ipath):
@@ -143,13 +177,13 @@ for kind, text in blocks:
         else:
             print("[img] MISSING:", _ipath)
     elif kind == "cap":
-        story.append(Paragraph(html.escape(text), CAP))
+        story.append(Paragraph(esc(text), CAP))
     elif kind == "note":
         story.append(HRFlowable(width="100%", thickness=0.5,
                                 color=colors.HexColor("#cccccc"), spaceBefore=10, spaceAfter=6))
-        story.append(Paragraph(html.escape(text), NOTE))
+        story.append(Paragraph(esc(text), NOTE))
     else:
-        story.append(Paragraph(html.escape(text), BODY))
+        story.append(Paragraph(esc(text), BODY))
 # 章节标题与后段保持同页（防“标题孤行”）
 _wrapped = []
 _j = 0
@@ -183,7 +217,7 @@ story = _wrapped
 new_story = [story[0]]
 new_story.append(Spacer(1, 2))
 for m in meta:
-    new_story.append(Paragraph(html.escape(m), META))
+    new_story.append(Paragraph(esc(m), META))
 new_story.append(HRFlowable(width="100%", thickness=0.7,
                             color=colors.HexColor("#999999"), spaceBefore=4, spaceAfter=8))
 new_story.extend(story[1:])

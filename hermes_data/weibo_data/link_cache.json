@@ -435,6 +435,32 @@
    "kind": "weibo_video",
    "extra": "卢麒元 2026-11-25 14:21:30 附评论转发；视频帖 5369103430714893；h5 落地页 200",
    "hits": 0
+  },
+  "https://video.weibo.com/show?fid=1034:5370204092563488": {
+   "first_parsed_at": "2026-11-29 11:51:17",
+   "last_parsed_at": "2026-11-29 11:51:17",
+   "url": "https://video.weibo.com/show?fid=1034:5370204092563488",
+   "title": "圣叹财经的微博视频",
+   "author": "圣叹财经",
+   "date": "2026-11-29 07:31:00",
+   "kind": "weibo_video",
+   "extra": "时长3分2秒（182s），播放1472次；h5形态 https://h5.video.weibo.com/show/1034:5370204092563488；所在帖 5370492525742985",
+   "sinaurl": "http://t.cn/AXTDKgbQ",
+   "hits": 1,
+   "last_seen_at": "2026-11-29 11:51:18"
+  },
+  "https://h5.video.weibo.com/show/1034:5370204092563488": {
+   "first_parsed_at": "2026-11-29 11:51:17",
+   "last_parsed_at": "2026-11-29 11:51:17",
+   "url": "https://h5.video.weibo.com/show/1034:5370204092563488",
+   "title": "圣叹财经的微博视频",
+   "author": "圣叹财经",
+   "date": "2026-11-29 07:31:00",
+   "kind": "weibo_video",
+   "extra": "时长3分2秒（182s）；原形 https://video.weibo.com/show?fid=1034:5370204092563488",
+   "sinaurl": "http://t.cn/AXTDKgbQ",
+   "hits": 2,
+   "last_seen_at": "2026-11-29 11:51:18"
   }
  },
  "aliases": {
@@ -482,6 +508,7 @@
   "https://m.toutiao.com/video/7707761098446979645?app=news_article&timestamp=1795152562&utm_campaign=client_share&is_hit_share_recommend=0&share_did=MS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp&share_uid=MS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L&req_id_new=2026112013292026DE67B58459533B4408&category_new=headline&upstream_biz=harmony_share_os&origin=system": "https://m.toutiao.com/video/7707761098446979645",
   "http://t.cn/AXTMAm1Y": "https://wx4.sinaimg.cn/large/00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg": "https://wx4.sinaimg.cn/large/00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F008EnPTfgy1ij9wuy56k9j30r1cmye83.jpg": "http://t.cn/AXTMrZ8T"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F008EnPTfgy1ij9wuy56k9j30r1cmye83.jpg": "http://t.cn/AXTMrZ8T",
+  "http://t.cn/AXTDKgbQ": "https://h5.video.weibo.com/show/1034:5370204092563488"
  }
 }

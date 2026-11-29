@@ -1,6 +1,6 @@
 -- Hermes Holographic Memory Export (text-only)
 -- Facts count: 7919
--- Exported: 2026-11-29T03:00:06.288385
+-- Exported: 2026-11-30T03:00:06.225930
 BEGIN TRANSACTION;
 
 CREATE TABLE entities (

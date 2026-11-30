@@ -461,6 +461,19 @@
    "sinaurl": "http://t.cn/AXTDKgbQ",
    "hits": 2,
    "last_seen_at": "2026-11-29 11:51:18"
+  },
+  "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw": {
+   "first_parsed_at": "2026-11-30 11:32:25",
+   "last_parsed_at": "2026-11-30 11:32:25",
+   "url": "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw",
+   "title": "卢麒元：资本主义的秘密",
+   "author": "卢麒元",
+   "date": "2026-11-29 19:00:00",
+   "kind": "wechat_article",
+   "extra": "公众号：共想者；正文标注此文公开发表于2012年初；微博帖 5370914813774220（卢麒元 2026-11-30 11:29:01 直享）",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw",
+   "hits": 1,
+   "last_seen_at": "2026-11-30 11:32:25"
   }
  },
  "aliases": {
@@ -509,6 +522,7 @@
   "http://t.cn/AXTMAm1Y": "https://wx4.sinaimg.cn/large/00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg": "https://wx4.sinaimg.cn/large/00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F008EnPTfgy1ij9wuy56k9j30r1cmye83.jpg": "http://t.cn/AXTMrZ8T",
-  "http://t.cn/AXTDKgbQ": "https://h5.video.weibo.com/show/1034:5370204092563488"
+  "http://t.cn/AXTDKgbQ": "https://h5.video.weibo.com/show/1034:5370204092563488",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw": "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw"
  }
 }

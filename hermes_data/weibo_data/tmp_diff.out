@@ -1,0 +1,4 @@
+baseline_len=252 block_len=252
+baseline_repr_tail='轮驱动。我们期待明年正式开启全国水循环系统性建设。'
+block_repr_tail='轮驱动。我们期待明年正式开启全国水循环系统性建设。'
+DIFF: 0 (byte-identical)

@@ -474,6 +474,44 @@
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw",
    "hits": 1,
    "last_seen_at": "2026-11-30 11:32:25"
+  },
+  "http://t.cn/AXHhCrvJ": {
+   "first_parsed_at": "2026-12-01 10:27:42",
+   "last_parsed_at": "2026-12-01 10:27:42",
+   "url": "http://t.cn/AXHhCrvJ",
+   "title": "卢麒元 | 2026.11.27-29日微博整理  资本殖民的时代该结束了/水循环系统性建设的重要性 / 运用AI构建强大的国家资管",
+   "author": "麒元视界",
+   "date": "2026-11-30T14:54:54+08:00",
+   "kind": "weibo_video",
+   "extra": "video.weibo.com fid=1034:5370965505540227；时长 454.856s；播放 4568",
+   "hits": 1,
+   "last_seen_at": "2026-12-01 10:28:19"
+  },
+  "https://video.weibo.com/show?fid=1034:5370965505540227": {
+   "first_parsed_at": "2026-12-01 10:27:42",
+   "last_parsed_at": "2026-12-01 10:27:42",
+   "url": "https://video.weibo.com/show?fid=1034:5370965505540227",
+   "title": "卢麒元 | 2026.11.27-29日微博整理  资本殖民的时代该结束了/水循环系统性建设的重要性 / 运用AI构建强大的国家资管",
+   "author": "麒元视界",
+   "date": "2026-11-30T14:54:54+08:00",
+   "kind": "weibo_video",
+   "extra": "video.weibo.com fid=1034:5370965505540227；时长 454.856s；播放 4568",
+   "sinaurl": "http://t.cn/AXHhCrvJ",
+   "hits": 1,
+   "last_seen_at": "2026-12-01 10:28:19"
+  },
+  "https://m.toutiao.com/article/7713615878344000019": {
+   "first_parsed_at": "2026-12-01 16:31:45",
+   "last_parsed_at": "2026-12-01 16:31:45",
+   "url": "https://m.toutiao.com/article/7713615878344000019",
+   "title": "卢麒元11251128原话原文逐句深度分析",
+   "author": "铅笔search",
+   "date": "2026-11-29 23:30:35",
+   "kind": "toutiao_article",
+   "extra": "今日头条文章；微博 5371352820747885（卢麒元 2026-12-01 16:29:29 分享，正文仅『网页链接』）；页面 HTTP 200、<title>/og:title 与标题一致；ld+json NewsArticle author.name=铅笔search、datePublished=2026-11-29T23:30:35+08:00；正文约 4659 字，系第三方（铅笔search）对卢麒元 11-25/11-28 讲话的逐句对照分析，非卢本人撰写",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L",
+   "hits": 1,
+   "last_seen_at": "2026-12-01 16:31:53"
   }
  },
  "aliases": {
@@ -523,6 +561,8 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg": "https://wx4.sinaimg.cn/large/00a1F1r6gy1ij9n18l4ohj310k1jv4ge.jpg",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F008EnPTfgy1ij9wuy56k9j30r1cmye83.jpg": "http://t.cn/AXTMrZ8T",
   "http://t.cn/AXTDKgbQ": "https://h5.video.weibo.com/show/1034:5370204092563488",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw": "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw": "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw",
+  "http://t.cn/AXHhCrvJ": "https://video.weibo.com/show?fid=1034:5370965505540227",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L": "https://m.toutiao.com/article/7713615878344000019"
  }
 }

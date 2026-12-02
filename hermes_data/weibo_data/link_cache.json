@@ -512,6 +512,18 @@
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L",
    "hits": 1,
    "last_seen_at": "2026-12-01 16:31:53"
+  },
+  "https://m.toutiao.com/video/7707310122703372809": {
+   "first_parsed_at": "2026-12-02 11:37:04",
+   "last_parsed_at": "2026-12-02 11:37:04",
+   "url": "https://m.toutiao.com/video/7707310122703372809",
+   "title": "资深金融专家卢麒元，解读《红楼梦》中的理财智慧 - 今日头条",
+   "author": "元衡论经",
+   "date": "2026-11-12T23:40:01+08:00",
+   "kind": "toutiao_video",
+   "extra": "时长PT8M24S；标题与微博正文逐字一致；源帖 5371641068521964（卢麒元 2026-12-02 11:34:54 分享）",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7707310122703372809%2F%3Fapp%3Dnews_article%26timestamp%3D1796181361%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D202612021115594658CD419DB90E3CB72F%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem",
+   "hits": 0
   }
  },
  "aliases": {
@@ -563,6 +575,7 @@
   "http://t.cn/AXTDKgbQ": "https://h5.video.weibo.com/show/1034:5370204092563488",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FPyxkiZRxg7azTRhuXlj_aw": "https://mp.weixin.qq.com/s/PyxkiZRxg7azTRhuXlj_aw",
   "http://t.cn/AXHhCrvJ": "https://video.weibo.com/show?fid=1034:5370965505540227",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L": "https://m.toutiao.com/article/7713615878344000019"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L": "https://m.toutiao.com/article/7713615878344000019",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7707310122703372809%2F%3Fapp%3Dnews_article%26timestamp%3D1796181361%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D202612021115594658CD419DB90E3CB72F%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7707310122703372809"
  }
 }

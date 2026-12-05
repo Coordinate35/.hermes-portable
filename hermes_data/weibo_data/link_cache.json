@@ -536,6 +536,31 @@
    "extra": "时长PT5M25S",
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7715128968646558246%2F%3Fapp%3Dnews_article%26timestamp%3D1796373367%26utm_campaign%3Dclient_share%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120416360703F871F9E450EDBF411B%26category_new%3D__search__%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem",
    "hits": 0
+  },
+  "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938": {
+   "first_parsed_at": "2026-12-05 12:19:11",
+   "last_parsed_at": "2026-12-05 12:19:11",
+   "url": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
+   "title": "卢麒元：美债破40.6万亿！拯救美债，五条路四条走不通？",
+   "author": "暖观生活",
+   "date": "页面显示发布时间 3天前（2026-12-05 抓取）",
+   "kind": "baidu_video",
+   "extra": "时长 04:29；播放 493（12:16 抓取）/515（12:17 复核）；标题与微博正文逐字一致；requests 直抓被安全验证拦截，browser_exec 渲染核验；干净 URL（仅 nid）浏览器可达",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_18281050372518373938%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg",
+   "hits": 3,
+   "last_seen_at": "2026-12-05 12:19:11"
+  },
+  "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw": {
+   "first_parsed_at": "2026-12-05 13:54:34",
+   "last_parsed_at": "2026-12-05 13:54:34",
+   "url": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw",
+   "title": "北京大学教授樊刚说：经济学家就是为利益集团服务的；经济学家就是应该不讲道德。",
+   "author": "叶无忧故事",
+   "date": "2026-12-04 01:08",
+   "kind": "wechat_article",
+   "extra": "公众号：叶无忧故事；ct=1796317729；由微博 @何新老家伙 12-05 08:39:55 帖分享，卢麒元 12-05 13:48:33 转发",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw",
+   "hits": 0
   }
  },
  "aliases": {
@@ -589,6 +614,10 @@
   "http://t.cn/AXHhCrvJ": "https://video.weibo.com/show?fid=1034:5370965505540227",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Farticle%2F7713615878344000019%2F%3Fapp%3Dnews_article%26timestamp%3D1796113689%26use_new_style%3D1%26req_id%3D2026120116280917A8883216D9619EE227%26group_id%3D7713615878344000019%26req_id_new%3D2026120116280917A8883216D9619EE227%26chn_id%3D-3%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L": "https://m.toutiao.com/article/7713615878344000019",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7707310122703372809%2F%3Fapp%3Dnews_article%26timestamp%3D1796181361%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D202612021115594658CD419DB90E3CB72F%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7707310122703372809",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7715128968646558246%2F%3Fapp%3Dnews_article%26timestamp%3D1796373367%26utm_campaign%3Dclient_share%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120416360703F871F9E450EDBF411B%26category_new%3D__search__%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7715128968646558246"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7715128968646558246%2F%3Fapp%3Dnews_article%26timestamp%3D1796373367%26utm_campaign%3Dclient_share%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120416360703F871F9E450EDBF411B%26category_new%3D__search__%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7715128968646558246",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_18281050372518373938%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
+  "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938&rawFrom=feed_video_landing&source=&sid_for_share=&ruk=BeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
+  "https://mbd.baidu.com/newspage/data/videolanding?nid=sv_18281050372518373938&sourceFrom=share": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw"
  }
 }

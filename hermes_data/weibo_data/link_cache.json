@@ -561,6 +561,19 @@
    "extra": "公众号：叶无忧故事；ct=1796317729；由微博 @何新老家伙 12-05 08:39:55 帖分享，卢麒元 12-05 13:48:33 转发",
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw",
    "hits": 0
+  },
+  "https://video.weibo.com/show?fid=1034:5372171485380613": {
+   "first_parsed_at": "2026-12-06 10:58:06",
+   "last_parsed_at": "2026-12-06 10:58:06",
+   "url": "https://video.weibo.com/show?fid=1034:5372171485380613",
+   "title": "新浪军事的微博视频",
+   "author": "新浪军事",
+   "date": "2026-12-03 19:20:25",
+   "kind": "weibo_video",
+   "extra": "#马斯克称比特币暂时安全# 视频 9万次播放 时长0:06；见于卢麒元 2026-12-06 10:54:53 附评论转发帖 5373080551557064",
+   "sinaurl": "http://t.cn/AXHcWfuf",
+   "hits": 2,
+   "last_seen_at": "2026-12-06 10:58:07"
   }
  },
  "aliases": {
@@ -618,6 +631,7 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_18281050372518373938%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
   "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938&rawFrom=feed_video_landing&source=&sid_for_share=&ruk=BeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
   "https://mbd.baidu.com/newspage/data/videolanding?nid=sv_18281050372518373938&sourceFrom=share": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw",
+  "http://t.cn/AXHcWfuf": "https://video.weibo.com/show?fid=1034:5372171485380613"
  }
 }

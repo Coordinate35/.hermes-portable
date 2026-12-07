@@ -1,0 +1,24 @@
+{
+ "id": "5373408083973078",
+ "created_at": "Mon Dec 07 08:36:23 +0800 2026",
+ "source": "iPhone 16e",
+ "repost_type": 3,
+ "isLongText": false,
+ "raw_text": "转发微博",
+ "text_stripped": "转发微博",
+ "hrefs": [],
+ "pic_num": 0,
+ "comments_count": 6,
+ "reposts_count": 12,
+ "attitudes_count": 46,
+ "pc_longtext": "",
+ "retweeted_status": {
+  "id": "5373404548171458",
+  "user": "卢麒元",
+  "created_at": "Mon Dec 07 08:22:20 +0800 2026",
+  "isLongText": false,
+  "raw_text": null,
+  "text_stripped": "开财开财，否极泰来。 ",
+  "pic_num": 1
+ }
+}

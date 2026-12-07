@@ -371,8 +371,8 @@
    "kind": "wechat_article",
    "extra": "公众号：共想者；微博主帖 5364881245081193（卢麒元 2026-11-13 19:53:46 分享）",
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FSy9bGtnRe8IIgxaIY4_Jqg",
-   "hits": 1,
-   "last_seen_at": "2026-11-13 19:57:01"
+   "hits": 3,
+   "last_seen_at": "2026-12-07 08:11:44"
   },
   "https://mp.weixin.qq.com/s/4zuW-eDDL1plBag1GOw-sw": {
    "first_parsed_at": "2026-11-15 10:47:37",
@@ -574,6 +574,30 @@
    "sinaurl": "http://t.cn/AXHcWfuf",
    "hits": 2,
    "last_seen_at": "2026-12-06 10:58:07"
+  },
+  "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_3808606170802083932": {
+   "first_parsed_at": "2026-12-07 10:06:34",
+   "last_parsed_at": "2026-12-07 10:06:34",
+   "url": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_3808606170802083932",
+   "title": "卢麒元12月4日这条微博，把《孟子》最后一章的分量彻底掀开了",
+   "author": "倾心说事",
+   "date": "2026-12-07 约07:00（抓取时页面显示“3小时前”）",
+   "kind": "baidu_video",
+   "extra": "时长 07:17；播放 5 次（抓取时点）；requests 直抓被百度安全验证拦截，browser_exec 渲染核验",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_3808606170802083932%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg",
+   "hits": 0
+  },
+  "https://mp.weixin.qq.com/s/VWqNJ8KaMWpHPMDiiyhVBg": {
+   "first_parsed_at": "2026-12-07 15:03:47",
+   "last_parsed_at": "2026-12-07 15:03:47",
+   "url": "https://mp.weixin.qq.com/s/VWqNJ8KaMWpHPMDiiyhVBg",
+   "title": "2027全球经济将进入一场世纪性的大混乱，我们要先行做一些基础性的准备工作",
+   "author": "正心以中11",
+   "date": "2026-12-05 10:50",
+   "kind": "wechat_article",
+   "extra": "公众号：勤思棠；系对卢麒元「明年全球经济将进入世纪性大混乱」预判的展开解读（国家资管/水循环国土再造/个人准备）；微博 5373504414551570",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FVWqNJ8KaMWpHPMDiiyhVBg",
+   "hits": 0
   }
  },
  "aliases": {
@@ -632,6 +656,8 @@
   "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938&rawFrom=feed_video_landing&source=&sid_for_share=&ruk=BeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
   "https://mbd.baidu.com/newspage/data/videolanding?nid=sv_18281050372518373938&sourceFrom=share": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_18281050372518373938",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw",
-  "http://t.cn/AXHcWfuf": "https://video.weibo.com/show?fid=1034:5372171485380613"
+  "http://t.cn/AXHcWfuf": "https://video.weibo.com/show?fid=1034:5372171485380613",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_3808606170802083932%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_3808606170802083932",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FVWqNJ8KaMWpHPMDiiyhVBg": "https://mp.weixin.qq.com/s/VWqNJ8KaMWpHPMDiiyhVBg"
  }
 }

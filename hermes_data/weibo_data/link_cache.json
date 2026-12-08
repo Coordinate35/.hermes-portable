@@ -598,6 +598,32 @@
    "extra": "公众号：勤思棠；系对卢麒元「明年全球经济将进入世纪性大混乱」预判的展开解读（国家资管/水循环国土再造/个人准备）；微博 5373504414551570",
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FVWqNJ8KaMWpHPMDiiyhVBg",
    "hits": 0
+  },
+  "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53": {
+   "first_parsed_at": "2026-12-08 11:11:31",
+   "last_parsed_at": "2026-12-08 11:11:31",
+   "url": "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53",
+   "title": "评论配图（1张，@远明-正心以中 在其引述帖下附的图片）",
+   "author": "远明-正心以中",
+   "date": "2026-12-08",
+   "kind": "weibo_compic",
+   "extra": "t.cn/AXHljUkV；原图 https://wx3.sinaimg.cn/large/00a1F1r6gy1ijta93856tj30u02ss7p1.jpg；首次见于 5373806626478982",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F00a1F1r6gy1ijta93856tj30u02ss7p1.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-08 11:11:31"
+  },
+  "http://t.cn/AXHljUkV": {
+   "first_parsed_at": "2026-12-08 11:11:31",
+   "last_parsed_at": "2026-12-08 11:11:31",
+   "url": "http://t.cn/AXHljUkV",
+   "title": "评论配图（1张，@远明-正心以中 在其引述帖下附的图片）",
+   "author": "远明-正心以中",
+   "date": "2026-12-08",
+   "kind": "weibo_compic",
+   "extra": "短链别名；原图 https://wx3.sinaimg.cn/large/00a1F1r6gy1ijta93856tj30u02ss7p1.jpg",
+   "sinaurl": "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53",
+   "hits": 1,
+   "last_seen_at": "2026-12-08 11:11:31"
   }
  },
  "aliases": {
@@ -658,6 +684,8 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F9DxAwmuFTaWq9mIG2qKuaw": "https://mp.weixin.qq.com/s/9DxAwmuFTaWq9mIG2qKuaw",
   "http://t.cn/AXHcWfuf": "https://video.weibo.com/show?fid=1034:5372171485380613",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmbd.baidu.com%2Fnewspage%2Fdata%2Fvideoshare%3Fnid%3Dsv_3808606170802083932%26rawFrom%3Dfeed_video_landing%26source%3D%26sid_for_share%3D%26ruk%3DBeiqQzscOTavHKm-u2EpAg": "https://mbd.baidu.com/newspage/data/videoshare?nid=sv_3808606170802083932",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FVWqNJ8KaMWpHPMDiiyhVBg": "https://mp.weixin.qq.com/s/VWqNJ8KaMWpHPMDiiyhVBg"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FVWqNJ8KaMWpHPMDiiyhVBg": "https://mp.weixin.qq.com/s/VWqNJ8KaMWpHPMDiiyhVBg",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F00a1F1r6gy1ijta93856tj30u02ss7p1.jpg": "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53",
+  "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53": "http://t.cn/AXHljUkV"
  }
 }

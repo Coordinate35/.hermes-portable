@@ -663,6 +663,19 @@
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717158399422595638%2F%3Fapp%3Dnews_article%26timestamp%3D1796829432%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120923170957D93053D1D839736FDA%26chn_id%3D94349560412%26category_new%3Dtt_video_immerse%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem",
    "hits": 1,
    "last_seen_at": "2026-12-09 23:32:19"
+  },
+  "https://video.weibo.com/show?fid=1034:5374482177523733": {
+   "first_parsed_at": "2026-12-10 12:32:53",
+   "last_parsed_at": "2026-12-10 12:32:53",
+   "url": "https://video.weibo.com/show?fid=1034:5374482177523733",
+   "title": "中国新闻网的微博视频",
+   "author": "中国新闻网",
+   "date": "2026-12-10 07:33:57",
+   "kind": "weibo_video",
+   "extra": "美联储又加息特朗普又急了（微博视频）",
+   "sinaurl": "http://t.cn/AXHny58U",
+   "hits": 1,
+   "last_seen_at": "2026-12-10 12:32:53"
   }
  },
  "aliases": {
@@ -728,6 +741,7 @@
   "https://photo.weibo.com/h5/comment/compic_id/1022:230597db611015654fa84a4453f21ae441df53": "http://t.cn/AXHljUkV",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F00a1F1r6gy1ijtloo0oclj30u02ss7p1.jpg": "https://wx2.sinaimg.cn/large/00a1F1r6gy1ijtloo0oclj30u02ss7p1.jpg",
   "https://photo.weibo.com/h5/comment/compic_id/1022:230597c5b8ec880545374c4cdda5e0e1ed33b3": "http://t.cn/AXHjW1M6",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717158399422595638%2F%3Fapp%3Dnews_article%26timestamp%3D1796829432%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120923170957D93053D1D839736FDA%26chn_id%3D94349560412%26category_new%3Dtt_video_immerse%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717158399422595638"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717158399422595638%2F%3Fapp%3Dnews_article%26timestamp%3D1796829432%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120923170957D93053D1D839736FDA%26chn_id%3D94349560412%26category_new%3Dtt_video_immerse%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717158399422595638",
+  "http://t.cn/AXHny58U": "https://video.weibo.com/show?fid=1034:5374482177523733"
  }
 }

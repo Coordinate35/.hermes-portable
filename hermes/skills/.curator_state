@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/home/coordinate35/.hermes/logs/curator/20261207-123224",
-  "last_run_at": "2026-12-07T12:32:24.839368+00:00",
-  "last_run_duration_seconds": 0.602316,
-  "last_run_summary": "auto: 2 marked stale, 2 archived, 2 reactivated; llm: skipped (consolidation off)",
-  "last_run_summary_shown_at": "2026-10-04T22:11:32.600106+00:00",
+  "last_report_path": "/home/coordinate35/.hermes/logs/curator/20261214-130038",
+  "last_run_at": "2026-12-14T13:00:38.054189+00:00",
+  "last_run_duration_seconds": 15.417219,
+  "last_run_summary": "auto: 2 archived, 1 reactivated; llm: skipped (consolidation off)",
+  "last_run_summary_shown_at": "2026-12-07T12:32:24.839368+00:00",
   "paused": false,
-  "run_count": 30
+  "run_count": 31
 }

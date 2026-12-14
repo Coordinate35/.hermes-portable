@@ -324,6 +324,7 @@ voice:
   beep_enabled: true
   silence_threshold: 200
   silence_duration: 3.0
+  voice_chat_mode: chained
 human_delay:
   mode: 'off'
   min_ms: 800
@@ -345,7 +346,6 @@ delegation:
   api_key: __REPLACE_WITH_YOUR_KEY__
   api_mode: ''
   inherit_mcp_toolsets: true
-  max_iterations: 250
   child_timeout_seconds: 600
   reasoning_effort: ''
   max_concurrent_children: 10
@@ -426,16 +426,17 @@ plugins:
     hrr_dim: '4096'
   enabled:
     - disk-cleanup
+    - google
+    - hermes-mobile-app-connector
+    - holographic
     - homeassistant
+    - qqbot
+    - weixin
   disabled: []
 hooks_auto_accept: false
 security:
   allow_private_urls: false
   redact_secrets: true
-  tirith_enabled: true
-  tirith_path: tirith
-  tirith_timeout: 5
-  tirith_fail_open: true
   website_blocklist:
     enabled: false
     domains: []
@@ -520,7 +521,7 @@ secrets:
 paste_collapse_threshold: 5
 paste_collapse_threshold_fallback: 5
 paste_collapse_char_threshold: 2000
-_config_version: 49
+_config_version: 59
 custom_providers:
   - api_key: __REPLACE_WITH_YOUR_KEY__
     base_url: https://api.deepseek.com
@@ -607,3 +608,9 @@ _left_core_scoped:
   - homeassistant
 _left_core_installed:
   - homeassistant
+  - qqbot
+  - weixin
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - weixin

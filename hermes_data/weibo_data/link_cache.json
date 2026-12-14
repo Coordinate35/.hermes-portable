@@ -689,6 +689,29 @@
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717859483992572443%2F%3Fapp%3Dnews_article%26timestamp%3D1797139560%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026121313255822BB023E15D565742FB3%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem",
    "hits": 1,
    "last_seen_at": "2026-12-13 13:41:56"
+  },
+  "http://t.cn/AXQAUUE7": {
+   "first_parsed_at": "2026-12-14 12:56:19",
+   "last_parsed_at": "2026-12-14 12:56:19",
+   "url": "http://t.cn/AXQAUUE7",
+   "title": "评论配图（@以古鉴今时势试试 在卢麒元帖下的留言配图）",
+   "author": "以古鉴今时势试试",
+   "date": "2026-12-14",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305971e095649c5a001a6244a8fbeaabb9453 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/0088Q1Obly1ik09h8cbgxj310k0uy7dz.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-14 12:56:19"
+  },
+  "https://wx2.sinaimg.cn/large/0088Q1Obly1ik09h8cbgxj310k0uy7dz.jpg": {
+   "first_parsed_at": "2026-12-14 12:56:19",
+   "last_parsed_at": "2026-12-14 12:56:19",
+   "url": "https://wx2.sinaimg.cn/large/0088Q1Obly1ik09h8cbgxj310k0uy7dz.jpg",
+   "title": "评论配图（@以古鉴今时势试试 在卢麒元帖下的留言配图）",
+   "author": "以古鉴今时势试试",
+   "date": "2026-12-14",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305971e095649c5a001a6244a8fbeaabb9453 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/0088Q1Obly1ik09h8cbgxj310k0uy7dz.jpg",
+   "hits": 0
   }
  },
  "aliases": {

@@ -5,14 +5,14 @@
     "created_by": null,
     "last_patched_at": "2026-08-19T06:38:27.037255+00:00",
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-05T17:51:01.335726+00:00",
-    "last_viewed_at": "2026-12-05T17:51:01.334296+00:00",
+    "last_used_at": "2026-12-14T08:29:51.702244+00:00",
+    "last_viewed_at": "2026-12-14T08:29:51.700962+00:00",
     "patch_count": 10,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 126,
-    "view_count": 126
+    "use_count": 127,
+    "view_count": 127
   },
   "airtable": {
     "archived_at": null,
@@ -149,7 +149,7 @@
     "view_count": 4
   },
   "bilibili-video-transcript": {
-    "archived_at": null,
+    "archived_at": "2026-12-14T13:00:38.451820+00:00",
     "created_at": "2026-11-10T04:50:28.599165+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -160,7 +160,7 @@
     "patch_count": 3,
     "patch_generation": 3,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 2,
     "view_count": 2
   },
@@ -227,14 +227,14 @@
     "created_by": null,
     "last_patched_at": "2026-10-11T10:49:04.945681+00:00",
     "last_reused_patch_generation": 6,
-    "last_used_at": "2026-11-11T14:11:52.339251+00:00",
-    "last_viewed_at": "2026-11-11T14:11:52.337535+00:00",
+    "last_used_at": "2026-12-14T08:30:37.252752+00:00",
+    "last_viewed_at": "2026-12-14T08:30:37.251498+00:00",
     "patch_count": 6,
     "patch_generation": 6,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 7,
+    "view_count": 7
   },
   "capital-flow-modeling": {
     "archived_at": null,
@@ -686,14 +686,30 @@
     "first_seen_at": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-13T19:00:46.849085+00:00",
-    "last_viewed_at": "2026-12-13T19:00:46.845616+00:00",
+    "last_used_at": "2026-12-14T19:00:25.094187+00:00",
+    "last_viewed_at": "2026-12-14T19:00:25.034146+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 36,
-    "view_count": 36
+    "use_count": 37,
+    "view_count": 37
+  },
+  "hermes-update-troubleshooting": {
+    "archived_at": null,
+    "created_at": "2026-12-14T08:30:34.733253+00:00",
+    "created_by": "agent",
+    "first_seen_at": null,
+    "last_patched_at": "2026-12-14T08:59:35.020779+00:00",
+    "last_reused_patch_generation": 11,
+    "last_used_at": "2026-12-14T09:07:10.501236+00:00",
+    "last_viewed_at": "2026-12-14T09:07:10.499833+00:00",
+    "patch_count": 11,
+    "patch_generation": 11,
+    "pinned": false,
+    "state": "active",
+    "use_count": 5,
+    "view_count": 5
   },
   "huggingface-hub": {
     "archived_at": null,
@@ -843,7 +859,7 @@
     "view_count": 1
   },
   "local-route-timing": {
-    "archived_at": null,
+    "archived_at": "2026-12-14T13:00:48.271192+00:00",
     "created_at": "2026-11-11T14:57:27.691304+00:00",
     "created_by": "agent",
     "first_seen_at": null,
@@ -854,7 +870,7 @@
     "patch_count": 11,
     "patch_generation": 11,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 4,
     "view_count": 4
   },
@@ -934,6 +950,22 @@
     "patch_count": 0,
     "pinned": false,
     "state": "stale",
+    "use_count": 0,
+    "view_count": 0
+  },
+  "microsoft-office": {
+    "archived_at": null,
+    "created_at": "2026-12-14T13:00:51.193863+00:00",
+    "created_by": null,
+    "first_seen_at": "2026-12-14T13:00:51.193877+00:00",
+    "last_patched_at": null,
+    "last_reused_patch_generation": 0,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "patch_generation": 0,
+    "pinned": false,
+    "state": "active",
     "use_count": 0,
     "view_count": 0
   },
@@ -1458,7 +1490,7 @@
     "patch_count": 39,
     "patch_generation": 13,
     "pinned": false,
-    "state": "stale",
+    "state": "active",
     "use_count": 1366,
     "view_count": 1366
   },
@@ -1506,16 +1538,16 @@
     "archived_at": null,
     "created_at": "2026-05-19T17:11:22.633496+00:00",
     "created_by": null,
-    "last_patched_at": "2026-12-11T10:07:01.174117+00:00",
+    "last_patched_at": "2026-12-14T09:09:36.983495+00:00",
     "last_reused_patch_generation": 228,
-    "last_used_at": "2026-12-13T12:21:15.073727+00:00",
-    "last_viewed_at": "2026-12-13T12:21:15.072500+00:00",
-    "patch_count": 238,
-    "patch_generation": 228,
+    "last_used_at": "2026-12-14T09:06:05.850608+00:00",
+    "last_viewed_at": "2026-12-14T09:06:05.802883+00:00",
+    "patch_count": 239,
+    "patch_generation": 229,
     "pinned": false,
     "state": "active",
-    "use_count": 6920,
-    "view_count": 6920
+    "use_count": 6925,
+    "view_count": 6925
   },
   "weights-and-biases": {
     "archived_at": null,

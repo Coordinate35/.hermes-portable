@@ -155,7 +155,7 @@ def main():
     
     try:
         result = subprocess.run(
-            ['python3', script_path],
+            [sys.executable, script_path],
             capture_output=True,
             text=True,
             timeout=120  # 2分钟超时

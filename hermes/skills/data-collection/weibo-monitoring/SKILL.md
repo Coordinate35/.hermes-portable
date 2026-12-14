@@ -361,6 +361,7 @@ hermes cronjob update <job_id> --deliver weixin
 4. **TTS 服务变更**：更新脚本中的 TTS endpoint 和超时参数
 5. **编辑本 SKILL.md 时**：文件含超长单行（mega-paragraph）——锚点提取一律用落盘 Python `str.find`；禁止 `grep -o` 带长上下文正则（回溯挂起实测 180s+，2026-10-03）。
 6. **交互会话跑附属脚本**（探针/抓取/核验）：若 `python3` 报 `No module named 'requests'` 或 import 异常，改用 `/usr/bin/python3`（3.12，自带 requests）并加 `PYTHONPATH= ` 前缀（Hermes 会话注入的 PYTHONPATH 指向 3.14 包、污染其它解释器；2026-10-11 实证）。
+7. **cron 预运行 `ModuleNotFoundError: No module named 'requests'`（2026-12-14 实例）**：Hermes 更新收尾窗口（16:31→17:00 更新 39,353 commits、依赖 16:59 装好、网关 17:01 重启）期间 cron 轮次先报 6 次 `GatewayUnavailableError`（Gateway draining / Gateway incompatible，各发一条 ⚠️ 失败通知到 QQ），17:05 起预运行报 wrapper 里 `subprocess.run(['python3', ...])` 在 worker 的 PATH 下解析到无 requests 的解释器。已把 wrapper 改为 `[sys.executable, script_path]`（wrapper 本身跑在依赖 venv 的 python 上，必有 requests）。处置：修后手跑一次 wrapper（输出 [SILENT] + SIGNAL(回补检查)）→ cron_failure_state 归零、last_check 刷新；再跑 `latest_post_probe.py` 核验故障窗口（last_check 16:31 → 17:08，两账号最新帖＝状态记录 → 真静默、无漏推）。判据总览：jobs.json `failure_streak` 多轮 GatewayUnavailable + `cron_failure_state.last_error` 含 requests traceback。
 
 ## 从Cron输出中检索原始微博内容
 

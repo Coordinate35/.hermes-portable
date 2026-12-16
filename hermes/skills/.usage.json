@@ -686,14 +686,14 @@
     "first_seen_at": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-15T19:00:32.424086+00:00",
-    "last_viewed_at": "2026-12-15T19:00:32.346335+00:00",
+    "last_used_at": "2026-12-16T19:00:25.595802+00:00",
+    "last_viewed_at": "2026-12-16T19:00:25.592756+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 38,
-    "view_count": 38
+    "use_count": 39,
+    "view_count": 39
   },
   "hermes-update-troubleshooting": {
     "archived_at": null,
@@ -1485,14 +1485,14 @@
     "created_by": "agent",
     "last_patched_at": "2026-12-08T03:13:12.175445+00:00",
     "last_reused_patch_generation": 13,
-    "last_used_at": "2026-12-15T00:44:50.057748+00:00",
-    "last_viewed_at": "2026-12-15T00:44:50.055931+00:00",
+    "last_used_at": "2026-12-16T03:53:03.269508+00:00",
+    "last_viewed_at": "2026-12-16T03:53:03.267969+00:00",
     "patch_count": 39,
     "patch_generation": 13,
     "pinned": false,
     "state": "active",
-    "use_count": 1367,
-    "view_count": 1367
+    "use_count": 1368,
+    "view_count": 1368
   },
   "wallstreetcn-news": {
     "archived_at": null,
@@ -1538,16 +1538,16 @@
     "archived_at": null,
     "created_at": "2026-05-19T17:11:22.633496+00:00",
     "created_by": null,
-    "last_patched_at": "2026-12-14T09:09:36.983495+00:00",
-    "last_reused_patch_generation": 229,
-    "last_used_at": "2026-12-15T00:40:46.502315+00:00",
-    "last_viewed_at": "2026-12-15T00:40:46.499382+00:00",
-    "patch_count": 239,
-    "patch_generation": 229,
+    "last_patched_at": "2026-12-16T00:41:19.878627+00:00",
+    "last_reused_patch_generation": 230,
+    "last_used_at": "2026-12-16T03:50:29.870324+00:00",
+    "last_viewed_at": "2026-12-16T03:50:29.868275+00:00",
+    "patch_count": 240,
+    "patch_generation": 230,
     "pinned": false,
     "state": "active",
-    "use_count": 6926,
-    "view_count": 6926
+    "use_count": 6928,
+    "view_count": 6928
   },
   "weights-and-biases": {
     "archived_at": null,

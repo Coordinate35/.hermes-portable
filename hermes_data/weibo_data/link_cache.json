@@ -712,6 +712,55 @@
    "kind": "weibo_compic",
    "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305971e095649c5a001a6244a8fbeaabb9453 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/0088Q1Obly1ik09h8cbgxj310k0uy7dz.jpg",
    "hits": 0
+  },
+  "https://weixin.qq.com/sph/AMmEaMUZkH": {
+   "first_parsed_at": "2026-12-17 10:12:58",
+   "last_parsed_at": "2026-12-17 10:12:58",
+   "url": "https://weixin.qq.com/sph/AMmEaMUZkH",
+   "title": "中国两年狂赚2.3万亿美元顺差，外储却几乎没涨：消失的美元去了哪？",
+   "author": "MacroNomos",
+   "date": "2026-12-16",
+   "kind": "wechat_channels",
+   "extra": "互动(2026-12-17 10:15抓取)：大拇指394/转发1196/爱心218/评论0；视频发布于2026-12-16 15:49（createtime 1797407388）；源帖 5377054793271292；无话题标签、无地点字段",
+   "sinaurl": "https://channels.weixin.qq.com/finder-preview/pages/sph?id=AMmEaMUZkH",
+   "hits": 3,
+   "last_seen_at": "2026-12-17 10:12:58"
+  },
+  "http://t.cn/AXQMp94x": {
+   "first_parsed_at": "2026-12-17 11:11:14",
+   "last_parsed_at": "2026-12-17 11:11:14",
+   "url": "http://t.cn/AXQMp94x",
+   "title": "评论配图（@至诚不息-为物不贰 在卢麒元帖下的留言配图）",
+   "author": "至诚不息-为物不贰",
+   "date": "2026-12-17",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6 ; show text href sinaurl -> https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg (1张)",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-17 11:11:14"
+  },
+  "https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6": {
+   "first_parsed_at": "2026-12-17 11:11:14",
+   "last_parsed_at": "2026-12-17 11:11:14",
+   "url": "https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6",
+   "title": "评论配图（@至诚不息-为物不贰 在卢麒元帖下的留言配图）",
+   "author": "至诚不息-为物不贰",
+   "date": "2026-12-17",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6 ; show text href sinaurl -> https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg (1张)",
+   "hits": 0
+  },
+  "https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg": {
+   "first_parsed_at": "2026-12-17 11:11:14",
+   "last_parsed_at": "2026-12-17 11:11:14",
+   "url": "https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg",
+   "title": "评论配图（@至诚不息-为物不贰 在卢麒元帖下的留言配图）",
+   "author": "至诚不息-为物不贰",
+   "date": "2026-12-17",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6 ; show text href sinaurl -> https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg (1张)",
+   "hits": 1,
+   "last_seen_at": "2026-12-17 11:11:14"
   }
  },
  "aliases": {
@@ -779,6 +828,9 @@
   "https://photo.weibo.com/h5/comment/compic_id/1022:230597c5b8ec880545374c4cdda5e0e1ed33b3": "http://t.cn/AXHjW1M6",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717158399422595638%2F%3Fapp%3Dnews_article%26timestamp%3D1796829432%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026120923170957D93053D1D839736FDA%26chn_id%3D94349560412%26category_new%3Dtt_video_immerse%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717158399422595638",
   "http://t.cn/AXHny58U": "https://video.weibo.com/show?fid=1034:5374482177523733",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717859483992572443%2F%3Fapp%3Dnews_article%26timestamp%3D1797139560%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026121313255822BB023E15D565742FB3%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717859483992572443"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717859483992572443%2F%3Fapp%3Dnews_article%26timestamp%3D1797139560%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026121313255822BB023E15D565742FB3%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717859483992572443",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fweixin.qq.com%2Fsph%2FAMmEaMUZkH": "https://weixin.qq.com/sph/AMmEaMUZkH",
+  "https://channels.weixin.qq.com/finder-preview/pages/sph?id=AMmEaMUZkH": "https://weixin.qq.com/sph/AMmEaMUZkH",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg": "http://t.cn/AXQMp94x"
  }
 }

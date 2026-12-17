@@ -80,6 +80,12 @@ sha256sum "$D/<文件名>"        # 必须等于 lock 里的 sha256
 systemd-run --user --unit=hermes-gw-restart --on-active=45s --collect /home/coordinate35/.local/bin/hermes gateway restart
 ```
 随即发消息告知「约 45 秒后重启，消息短暂无响应」。`hermes gateway restart` 同时刷新过期的 service definition。
+
+- **重启会被自己挡住**：若执行时还有活跃 agent run（正在回复用户的那一轮也算），命令直接失败：`✗ Refusing to restart the gateway: 1 live session(s) would be interrupted. • 1 active agent run(s)`。确认后用 `--yes` 再排一次定时：
+  ```bash
+  systemd-run --user --unit=hermes-gw-restart2 --on-active=40s --collect /home/coordinate35/.local/bin/hermes gateway restart --yes
+  ```
+  成败看 `journalctl --user -u hermes-gw-restart2 --no-pager -n 20`；日志里 `dependency lock still held after 10.0s; continuing without it` 无害。
 重启后核对：`hermes --version`、`systemctl --user show -p MainPID -p ActiveEnterTimestamp hermes-gateway.service`（PID/时间应变新）、`hermes gateway status` 的 ⚠ 清零、`hermes cron list` 里此前被 `Gateway draining` 打断的 job 恢复 ok。
 
 ## 磁盘与备份

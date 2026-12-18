@@ -761,6 +761,56 @@
    "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2305979262c99dbb183834ec76b1be3ce0c1e6 ; show text href sinaurl -> https://wx4.sinaimg.cn/large/008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg (1张)",
    "hits": 1,
    "last_seen_at": "2026-12-17 11:11:14"
+  },
+  "http://t.cn/AXQaUkhK": {
+   "first_parsed_at": "2026-12-18 15:19:54",
+   "last_parsed_at": "2026-12-18 15:19:54",
+   "url": "http://t.cn/AXQaUkhK",
+   "title": "评论配图（@过客丶夏 在卢麒元帖下的留言配图，1张长图）",
+   "author": "过客丶夏",
+   "date": "2026-12-18",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795 ; show text href sinaurl -> https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg (1220x7671 长截图《两条传承的对照：苏格拉底—柏拉图与孔子—孟子》+对照表)；源帖 5377494450703046",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-18 15:19:54"
+  },
+  "https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795": {
+   "first_parsed_at": "2026-12-18 15:19:54",
+   "last_parsed_at": "2026-12-18 15:19:54",
+   "url": "https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795",
+   "title": "评论配图（@过客丶夏 在卢麒元帖下的留言配图，1张长图）",
+   "author": "过客丶夏",
+   "date": "2026-12-18",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795 ; show text href sinaurl -> https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg (1220x7671 长截图《两条传承的对照：苏格拉底—柏拉图与孔子—孟子》+对照表)；源帖 5377494450703046",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg",
+   "hits": 2,
+   "last_seen_at": "2026-12-18 15:19:54"
+  },
+  "https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg": {
+   "first_parsed_at": "2026-12-18 15:19:54",
+   "last_parsed_at": "2026-12-18 15:19:54",
+   "url": "https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg",
+   "title": "评论配图（@过客丶夏 在卢麒元帖下的留言配图，1张长图）",
+   "author": "过客丶夏",
+   "date": "2026-12-18",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795 ; show text href sinaurl -> https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg (1220x7671 长截图《两条传承的对照：苏格拉底—柏拉图与孔子—孟子》+对照表)；源帖 5377494450703046",
+   "hits": 1,
+   "last_seen_at": "2026-12-18 15:19:54"
+  },
+  "https://www.xueqiu.com/2147332855/421432897": {
+   "first_parsed_at": "2026-12-18 15:35:44",
+   "last_parsed_at": "2026-12-18 15:35:44",
+   "url": "https://www.xueqiu.com/2147332855/421432897",
+   "title": "中投公司停止投资美国私募",
+   "author": "梦想的左岸",
+   "date": "2026-12-18 00:12",
+   "kind": "xueqiu_post",
+   "extra": "雪球帖；来自 HarmonyOS · 重庆；正文称中投已告知黑石、贝莱德、TPG 等暂不认购其新设的带美国资产基金（据彭博社 12 月报道）",
+   "sinaurl": "http://t.cn/AXQaGPCj",
+   "hits": 0
   }
  },
  "aliases": {
@@ -831,6 +881,9 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7717859483992572443%2F%3Fapp%3Dnews_article%26timestamp%3D1797139560%26utm_campaign%3Dclient_share%26is_hit_share_recommend%3D0%26share_did%3DMS4wLjACAAAAahYpwdw4ZyPhOc4essjyiNqIEGBrulKkzhLr7yAceGr0Hljc1fJTeA2BW8D6D7gp%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26req_id_new%3D2026121313255822BB023E15D565742FB3%26category_new%3Dheadline%26upstream_biz%3Dharmony_share_os%26origin%3Dsystem": "https://m.toutiao.com/video/7717859483992572443",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fweixin.qq.com%2Fsph%2FAMmEaMUZkH": "https://weixin.qq.com/sph/AMmEaMUZkH",
   "https://channels.weixin.qq.com/finder-preview/pages/sph?id=AMmEaMUZkH": "https://weixin.qq.com/sph/AMmEaMUZkH",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg": "http://t.cn/AXQMp94x"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg": "http://t.cn/AXQMp94x",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg": "https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwww.xueqiu.com%2F2147332855%2F421432897": "https://www.xueqiu.com/2147332855/421432897",
+  "http://t.cn/AXQaGPCj": "https://www.xueqiu.com/2147332855/421432897"
  }
 }

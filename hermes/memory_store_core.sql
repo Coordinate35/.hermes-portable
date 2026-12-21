@@ -1,6 +1,6 @@
 -- Hermes Holographic Memory Export (text-only)
 -- Facts count: 7919
--- Exported: 2026-12-19T03:00:36.730252
+-- Exported: 2026-12-21T11:01:14.854656
 BEGIN TRANSACTION;
 
 CREATE TABLE entities (
@@ -44,6 +44,14 @@ CREATE TABLE fact_embeddings (
     revision   TEXT NOT NULL DEFAULT '',  -- random, new with every write: a vector made again is read again
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+CREATE TABLE fact_embeddings_reserve (
+    fact_id    INTEGER PRIMARY KEY,
+    model      TEXT NOT NULL,
+    text_hash  TEXT NOT NULL,
+    vector     BLOB NOT NULL,
+    revision   TEXT NOT NULL DEFAULT '',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
 CREATE TABLE fact_entities (
     fact_id   INTEGER REFERENCES facts(fact_id),
     entity_id INTEGER REFERENCES entities(entity_id),
@@ -80,7 +88,7 @@ CREATE TABLE fact_versions (
     src_session_id TEXT,
     src_user_id    TEXT,
     src_user_name  TEXT,
-    src_origin     TEXT,  -- 0.15.0: said / confirmed / inferred; a file an older version created gets it on migration
+    src_origin     TEXT, src_workspace TEXT,  -- 0.15.0: said / confirmed / inferred; a file an older version created gets it on migration
     UNIQUE (fact_id, seq)
 );
 CREATE VIRTUAL TABLE fact_versions_fts

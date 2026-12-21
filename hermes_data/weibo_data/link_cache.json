@@ -723,8 +723,8 @@
    "kind": "wechat_channels",
    "extra": "互动(2026-12-17 10:15抓取)：大拇指394/转发1196/爱心218/评论0；视频发布于2026-12-16 15:49（createtime 1797407388）；源帖 5377054793271292；无话题标签、无地点字段",
    "sinaurl": "https://channels.weixin.qq.com/finder-preview/pages/sph?id=AMmEaMUZkH",
-   "hits": 3,
-   "last_seen_at": "2026-12-17 10:12:58"
+   "hits": 4,
+   "last_seen_at": "2026-12-19 09:18:03"
   },
   "http://t.cn/AXQMp94x": {
    "first_parsed_at": "2026-12-17 11:11:14",
@@ -772,8 +772,8 @@
    "kind": "weibo_compic",
    "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795 ; show text href sinaurl -> https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg (1220x7671 长截图《两条传承的对照：苏格拉底—柏拉图与孔子—孟子》+对照表)；源帖 5377494450703046",
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg",
-   "hits": 1,
-   "last_seen_at": "2026-12-18 15:19:54"
+   "hits": 3,
+   "last_seen_at": "2026-12-19 16:44:34"
   },
   "https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795": {
    "first_parsed_at": "2026-12-18 15:19:54",
@@ -797,8 +797,8 @@
    "date": "2026-12-18",
    "kind": "weibo_compic",
    "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795 ; show text href sinaurl -> https://wx3.sinaimg.cn/large/008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg (1220x7671 长截图《两条传承的对照：苏格拉底—柏拉图与孔子—孟子》+对照表)；源帖 5377494450703046",
-   "hits": 1,
-   "last_seen_at": "2026-12-18 15:19:54"
+   "hits": 2,
+   "last_seen_at": "2026-12-19 09:17:16"
   },
   "https://www.xueqiu.com/2147332855/421432897": {
    "first_parsed_at": "2026-12-18 15:35:44",

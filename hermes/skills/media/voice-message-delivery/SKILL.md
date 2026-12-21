@@ -168,6 +168,8 @@ from melo.api import TTS  # import 之后不再设置上述环境变量
 edge-tts --text "播报内容" --voice zh-CN-XiaoxiaoNeural --write-media /tmp/output.mp3
 ```
 
+**⚠️ 稿文件尾部换行坑（2026-12-21 cron 实测）**：`edge-tts --text "$(cat 稿文件)"` 若文件以 `\n` 结尾，连续两次均报 `NoAudioReceived: No audio was received`（同刻短文本测试正常＝服务可用，非 403）；用 `tr -d '\n' < 稿文件` 去掉换行后同一稿一次成功（466 字 → 106.4s / 638KB）。结论：edge-tts 传参前先 `tr -d '\n'`，勿直接 `$(cat)` 带尾换行的文件。
+
 输出为 MP3 格式，QQ Bot 同样支持 MEDIA 内联投递。如需 WAV 格式可加 `ffmpeg` 转码：
 ```bash
 edge-tts --text "播报内容" --voice zh-CN-XiaoxiaoNeural --write-media /tmp/output.mp3
@@ -188,7 +190,7 @@ cd ~/hermes_data/piper && cat /tmp/voice_text.txt | ./.venv/bin/piper --model mo
 
 ## 平台感知消息规则（QQ Bot）
 
-**（2026-11-06 实测·三级全挂）**：win_tts 报 `curl failed (network/timeout)`（宿主机服务不可达）、MeloTTS 报 `bert-base-japanese-v3` 缓存缺失（同 2026-10-11）、edge-tts 与内置 `text_to_speech` 均 403 `WSServerHandshakeError`（`Sec-MS-GEC` 由本地时钟派生，系统时钟与服务端偏差即 403；连试两次同为 403、非瞬时抖动）。此时按 cron 规则只发文字并在回复中标注「⚠️ 语音生成失败（三级均不可用）」＋各级原因；不要伪造成功、不要反复重试同一级。（同日 13:20 轮复核：仍三级全挂——win_tts exit 2 `curl failed (network/timeout)`、MeloTTS 仍 `bert-base-japanese-v3` LocalEntryNotFoundError/OSError、edge-tts 仍 403；宿主机与微软侧均未恢复。）（2026-11-07 10:54 轮复核：同一形态持续——win_tts exit 2、MeloTTS 同 OSError（hf-mirror 不可达）、edge-tts 两次均 403 且 `Sec-MS-GEC` 两次完全相同＝时钟派生值未变、非瞬时抖动；直接只发文字并标注三级失败原因。）**（2026-12-08 11:12 微博轮复核：同形态再现——win_tts exit 2 `curl failed`（`ip -4 -o addr` 仅见 enp0s3 NAT 10.0.2.15，Host-Only 网卡未挂载）、MeloTTS 同 `bert-base-japanese-v3` LocalEntryNotFoundError、内置 `text_to_speech` 与 `edge-tts` CLI 均 403；**Piper 第4级一次成功**：700 字中文稿 104.5s／4.6MB（zh_CN-huayan-medium），远快于 edge 且无网络依赖——三级全挂时直接上 Piper，勿只发文字。）（2026-11-07 21:36 微博轮复核：仍三级全挂——win_tts exit 2 `curl failed`、MeloTTS 同 `bert-base-japanese-v3` LocalEntryNotFoundError、edge-tts CLI 与内置 text_to_speech 均 403 同一 `Sec-MS-GEC` 值。只发文字并标注失败即可；另注意 `head -c` 截断中文稿会产生 surrogate、edge-tts 报 UnicodeEncodeError（exit 仍 0）——传长稿一律用 `"$(cat 文件)"`，勿按字节裁切。）**
+**（2026-11-06 实测·三级全挂）**：win_tts 报 `curl failed (network/timeout)`（宿主机服务不可达）、MeloTTS 报 `bert-base-japanese-v3` 缓存缺失（同 2026-10-11）、edge-tts 与内置 `text_to_speech` 均 403 `WSServerHandshakeError`（`Sec-MS-GEC` 由本地时钟派生，系统时钟与服务端偏差即 403；连试两次同为 403、非瞬时抖动）。此时按 cron 规则只发文字并在回复中标注「⚠️ 语音生成失败（三级均不可用）」＋各级原因；不要伪造成功、不要反复重试同一级。（同日 13:20 轮复核：仍三级全挂——win_tts exit 2 `curl failed (network/timeout)`、MeloTTS 仍 `bert-base-japanese-v3` LocalEntryNotFoundError/OSError、edge-tts 仍 403；宿主机与微软侧均未恢复。）（2026-11-07 10:54 轮复核：同一形态持续——win_tts exit 2、MeloTTS 同 OSError（hf-mirror 不可达）、edge-tts 两次均 403 且 `Sec-MS-GEC` 两次完全相同＝时钟派生值未变、非瞬时抖动；直接只发文字并标注三级失败原因。）**（2026-12-08 11:12 微博轮复核：同形态再现——win_tts exit 2 `curl failed`（`ip -4 -o addr` 仅见 enp0s3 NAT 10.0.2.15，Host-Only 网卡未挂载）、MeloTTS 同 `bert-base-japanese-v3` LocalEntryNotFoundError、内置 `text_to_speech` 与 `edge-tts` CLI 均 403；**Piper 第4级一次成功**：700 字中文稿 104.5s／4.6MB（zh_CN-huayan-medium），远快于 edge 且无网络依赖——三级全挂时直接上 Piper，勿只发文字。）（2026-12-21 11:19 复核：win_tts 仍 exit 2（Host-Only 未挂载）、MeloTTS 仍缺 bert-base-japanese-v3；**edge-tts CLI 恢复可用**（未再 403）——九条微博口播 2011 字拆 3 段 434/829/747 字，生成 92.0/178.4/163.8s，均成功、三段各 <3min。）（2026-11-07 21:36 微博轮复核：仍三级全挂——win_tts exit 2 `curl failed`、MeloTTS 同 `bert-base-japanese-v3` LocalEntryNotFoundError、edge-tts CLI 与内置 text_to_speech 均 403 同一 `Sec-MS-GEC` 值。只发文字并标注失败即可；另注意 `head -c` 截断中文稿会产生 surrogate、edge-tts 报 UnicodeEncodeError（exit 仍 0）——传长稿一律用 `"$(cat 文件)"`，勿按字节裁切。）**
 
 来源为 QQ Bot 时：
 

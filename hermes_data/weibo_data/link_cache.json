@@ -811,6 +811,19 @@
    "extra": "雪球帖；来自 HarmonyOS · 重庆；正文称中投已告知黑石、贝莱德、TPG 等暂不认购其新设的带美国资产基金（据彭博社 12 月报道）",
    "sinaurl": "http://t.cn/AXQaGPCj",
    "hits": 0
+  },
+  "https://m.toutiao.com/video/7720270477222085171": {
+   "first_parsed_at": "2026-12-21 11:17:19",
+   "last_parsed_at": "2026-12-21 11:17:19",
+   "url": "https://m.toutiao.com/video/7720270477222085171",
+   "title": "凯恩斯：繁荣的本质是对未来收益的乐观预期",
+   "author": "桃李讲堂",
+   "date": "2026-12-17T21:52:36+08:00",
+   "kind": "toutiao_video",
+   "extra": "时长PT1M13S",
+   "sinaurl": "https://m.toutiao.com/is/AmCAKq7sw3s",
+   "hits": 2,
+   "last_seen_at": "2026-12-21 11:17:19"
   }
  },
  "aliases": {
@@ -884,6 +897,9 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F008EnPTfgy1ik3oq5gof2j30xs9eznpe.jpg": "http://t.cn/AXQMp94x",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.cn%2Flarge%2F008yWJCngy1ik51pps1wwj30xw5x3x6p.jpg": "https://photo.weibo.com/h5/comment/compic_id/1022:2329755377493549976795",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwww.xueqiu.com%2F2147332855%2F421432897": "https://www.xueqiu.com/2147332855/421432897",
-  "http://t.cn/AXQaGPCj": "https://www.xueqiu.com/2147332855/421432897"
+  "http://t.cn/AXQaGPCj": "https://www.xueqiu.com/2147332855/421432897",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fis%2FAmCAKq7sw3s%2F": "https://m.toutiao.com/video/7720270477222085171",
+  "https://m.toutiao.com/is/AmCAKq7sw3s": "https://m.toutiao.com/video/7720270477222085171",
+  "https://m.toutiao.com/is/AmCAKq7sw3s/": "https://m.toutiao.com/video/7720270477222085171"
  }
 }

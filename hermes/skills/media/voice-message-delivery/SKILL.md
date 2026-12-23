@@ -184,7 +184,7 @@ ffmpeg -y -i /tmp/output.mp3 /tmp/output.wav
 cd ~/hermes_data/piper && cat /tmp/voice_text.txt | ./.venv/bin/piper --model models/zh_CN-huayan-medium.onnx --output_file /tmp/weibo_voice.wav
 ```
 
-实测 430 字中文约 62s、2.7MB WAV，合成 1s 内完成；交付时须在标注行说明是备用引擎（如「🎙️ 语音由本地 Piper 生成（三级链全挂：…）」），不得冒领第 1/2/3 级。
+实测 430 字中文约 62s、2.7MB WAV，合成 1s 内完成；交付时须在标注行说明是备用引擎（如「🎙️ 语音由本地 Piper 生成（三级链全挂：…）」），不得冒领第 1/2/3 级。**⚠️ 必须加 `PYTHONPATH=` 前缀**（`PYTHONPATH= ./.venv/bin/piper …`）：Hermes 终端注入的 PYTHONPATH 指向 3.14 包，不置空时 piper 的 numpy C 扩展 import 即报 `No module named 'numpy._core._multiarray_umath'`（2026-12-23 实测；同轮 182 字 39.8s/1.76MB 一次成功）。
 
 **第 1 级失败先查网卡而非服务**：`ip -br addr` 若只见 `enp0s3 NAT`、无 `192.168.56.x`，说明 VirtualBox Host-Only 网卡未挂载（非 Windows 服务问题，重启 VM/重配网卡前该级必失败）；此时也无需再用任何方式访问 192.168.56.1（安全扫描会拦）。MeloTTS 报 `outgoing traffic has been disabled`/`bert-base-japanese-v3` 系离线模式＋缺缓存，非网络问题。
 

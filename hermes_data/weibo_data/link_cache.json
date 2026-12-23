@@ -824,6 +824,32 @@
    "sinaurl": "https://m.toutiao.com/is/AmCAKq7sw3s",
    "hits": 2,
    "last_seen_at": "2026-12-21 11:17:19"
+  },
+  "https://video.weibo.com/show?fid=1034:5379180750372879": {
+   "first_parsed_at": "2026-12-23 14:02:14",
+   "last_parsed_at": "2026-12-23 14:02:14",
+   "url": "https://video.weibo.com/show?fid=1034:5379180750372879",
+   "title": "新浪军事的微博视频",
+   "author": "新浪军事",
+   "date": "2026-12-23 06:55:20",
+   "kind": "weibo_video",
+   "extra": "附评论转发来源帖 5379180860277241（新浪军事 2026-12-23 06:55:20「最严芯片禁令」长帖，710字）；播放7万次；h5形态 https://h5.video.weibo.com/show/1034:5379180750372879；解析链 t.cn/AXQ3vqfW → video.weibo.com → h5（HTTP 200）",
+   "sinaurl": "http://t.cn/AXQ3vqfW",
+   "hits": 1,
+   "last_seen_at": "2026-12-23 14:02:14"
+  },
+  "https://h5.video.weibo.com/show/1034:5379180750372879": {
+   "first_parsed_at": "2026-12-23 14:02:14",
+   "last_parsed_at": "2026-12-23 14:02:14",
+   "url": "https://h5.video.weibo.com/show/1034:5379180750372879",
+   "title": "新浪军事的微博视频",
+   "author": "新浪军事",
+   "date": "2026-12-23 06:55:20",
+   "kind": "weibo_video",
+   "extra": "原形 https://video.weibo.com/show?fid=1034:5379180750372879；被转帖 5379180860277241",
+   "sinaurl": "http://t.cn/AXQ3vqfW",
+   "hits": 2,
+   "last_seen_at": "2026-12-23 14:02:14"
   }
  },
  "aliases": {
@@ -900,6 +926,7 @@
   "http://t.cn/AXQaGPCj": "https://www.xueqiu.com/2147332855/421432897",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fis%2FAmCAKq7sw3s%2F": "https://m.toutiao.com/video/7720270477222085171",
   "https://m.toutiao.com/is/AmCAKq7sw3s": "https://m.toutiao.com/video/7720270477222085171",
-  "https://m.toutiao.com/is/AmCAKq7sw3s/": "https://m.toutiao.com/video/7720270477222085171"
+  "https://m.toutiao.com/is/AmCAKq7sw3s/": "https://m.toutiao.com/video/7720270477222085171",
+  "http://t.cn/AXQ3vqfW": "https://h5.video.weibo.com/show/1034:5379180750372879"
  }
 }

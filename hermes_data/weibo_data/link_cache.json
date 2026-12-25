@@ -850,6 +850,19 @@
    "sinaurl": "http://t.cn/AXQ3vqfW",
    "hits": 2,
    "last_seen_at": "2026-12-23 14:02:14"
+  },
+  "https://video.weibo.com/show?fid=1034:5379789104545874": {
+   "first_parsed_at": "2026-12-25 13:25:08",
+   "last_parsed_at": "2026-12-25 13:25:08",
+   "url": "https://video.weibo.com/show?fid=1034:5379789104545874",
+   "title": "收集老照片的微博视频",
+   "author": "收集老照片",
+   "date": "2026-12-24 23:14:25",
+   "kind": "weibo_video",
+   "extra": "微博视频号视频（卢麒元 12-25 附评论转发帖 5380001910490326 内嵌卡片）；page_info play_count=1万次播放",
+   "sinaurl": "http://t.cn/AXQFqfBP",
+   "hits": 2,
+   "last_seen_at": "2026-12-25 13:25:08"
   }
  },
  "aliases": {
@@ -927,6 +940,7 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fis%2FAmCAKq7sw3s%2F": "https://m.toutiao.com/video/7720270477222085171",
   "https://m.toutiao.com/is/AmCAKq7sw3s": "https://m.toutiao.com/video/7720270477222085171",
   "https://m.toutiao.com/is/AmCAKq7sw3s/": "https://m.toutiao.com/video/7720270477222085171",
-  "http://t.cn/AXQ3vqfW": "https://h5.video.weibo.com/show/1034:5379180750372879"
+  "http://t.cn/AXQ3vqfW": "https://h5.video.weibo.com/show/1034:5379180750372879",
+  "http://t.cn/AXQFqfBP": "https://video.weibo.com/show?fid=1034:5379789104545874"
  }
 }

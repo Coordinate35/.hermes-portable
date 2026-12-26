@@ -81,7 +81,9 @@ print("non-ASCII charset size:", len(TEST_SET))
 FONT = None
 SYM = None          # 表情符号回退字体名（仅用于主字体缺字形的字符）
 MISSING = set()     # 主字体缺失、由 SYM 渲染的字符
+SYM_MAP = {}        # 字符 → 实际回退字体名（多字体回退，2026-12-27）
 SYM_PATH = "/usr/share/fonts/truetype/noto/NotoSansSymbols2-Regular.ttf"
+SYM_PATHS = [SYM_PATH, os.path.expanduser("~/hermes_data/fonts/emoji_subset_1f99f.ttf")]
 CANDIDATES = [
     "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc",
     "/usr/share/fonts/truetype/wqy/wqy-microhei.ttc",
@@ -91,15 +93,19 @@ CANDIDATES = [
 
 
 def _sym_cmap():
-    """注册符号回退字体并返回其 cmap（失败返回空 dict）。"""
-    if not os.path.exists(SYM_PATH):
-        return None, {}
-    try:
-        pdfmetrics.registerFont(TTFont("SYMFB", SYM_PATH))
-        _c = getattr(pdfmetrics.getFont("SYMFB").face, "charToGlyph", {}) or {}
-        return "SYMFB", _c
-    except Exception:
-        return None, {}
+    """注册符号回退字体并返回 [(字体名, cmap)]（失败返回空列表）。"""
+    out = []
+    for _i, _sp in enumerate(SYM_PATHS):
+        if not os.path.exists(_sp):
+            continue
+        try:
+            _nm = "SYMFB" if _i == 0 else f"SYMFB{_i}"
+            pdfmetrics.registerFont(TTFont(_nm, _sp))
+            _c = getattr(pdfmetrics.getFont(_nm).face, "charToGlyph", {}) or {}
+            out.append((_nm, _c))
+        except Exception:
+            continue
+    return out
 
 
 for _i, _p in enumerate(CANDIDATES):
@@ -111,13 +117,14 @@ for _i, _p in enumerate(CANDIDATES):
         _cmap = getattr(pdfmetrics.getFont(_name).face, "charToGlyph", {}) or {}
         _missing = sorted(chr(c) for c in TEST_SET if c not in _cmap)
         if _missing:
-            # 少量表情/符号缺字形 → 回退到 Noto Sans Symbols2（2026-11-28）
-            _sname, _scmap = _sym_cmap()
-            if _sname:
-                _still = [c for c in _missing if ord(c) not in _scmap]
+            # 少量表情/符号缺字形 → 回退到符号字体（2026-11-28；2026-12-27 支持多字体）
+            _sf = _sym_cmap()
+            if _sf:
+                _still = [c for c in _missing if not any(ord(c) in _cm for _, _cm in _sf)]
                 if not _still:
-                    FONT, SYM, MISSING = _name, _sname, set(_missing)
-                    print(f"[font] OK {_p} (CJK) + {SYM_PATH} (fallback: {''.join(_missing)})")
+                    FONT, SYM, MISSING = _name, _sf[0][0], set(_missing)
+                    SYM_MAP = {c: next(nm for nm, _cm in _sf if ord(c) in _cm) for c in _missing}
+                    print(f"[font] OK {_p} (CJK) + 符号回退 (fallback: {''.join(_missing)})")
                     break
             print(f"[font] skip {_p}: missing {''.join(_missing)[:50]}")
             continue
@@ -136,7 +143,8 @@ def esc(t):
     s = html.escape(t)
     for _ch in MISSING:
         if _ch in s:
-            s = s.replace(_ch, f'<font name="{SYM}">{_ch}</font>')
+            _fn = SYM_MAP.get(_ch) or SYM
+            s = s.replace(_ch, f'<font name="{_fn}">{_ch}</font>')
     return s
 
 # ---------------- 样式与文档 ----------------

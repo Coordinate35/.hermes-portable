@@ -863,6 +863,19 @@
    "sinaurl": "http://t.cn/AXQFqfBP",
    "hits": 2,
    "last_seen_at": "2026-12-25 13:25:08"
+  },
+  "https://m.douban.com/note/875150898?from=author": {
+   "first_parsed_at": "2026-12-27 01:06:46",
+   "last_parsed_at": "2026-12-27 01:06:46",
+   "url": "https://m.douban.com/note/875150898?from=author",
+   "title": "简评许倬云",
+   "author": "闲云",
+   "date": "2025-08-15 09:21:16",
+   "kind": "douban_note",
+   "extra": "豆瓣日记 · 作者 闲云（douban.com/people/chenchanghui）· 四川 · 正文 1012 字 · 评论 0 · 阅读 289 · 以 rexxar API + web_extract 渲染双源核验",
+   "sinaurl": "https://m.douban.com/note/875150898",
+   "hits": 7,
+   "last_seen_at": "2026-12-27 01:17:03"
   }
  },
  "aliases": {
@@ -941,6 +954,10 @@
   "https://m.toutiao.com/is/AmCAKq7sw3s": "https://m.toutiao.com/video/7720270477222085171",
   "https://m.toutiao.com/is/AmCAKq7sw3s/": "https://m.toutiao.com/video/7720270477222085171",
   "http://t.cn/AXQ3vqfW": "https://h5.video.weibo.com/show/1034:5379180750372879",
-  "http://t.cn/AXQFqfBP": "https://video.weibo.com/show?fid=1034:5379789104545874"
+  "http://t.cn/AXQFqfBP": "https://video.weibo.com/show?fid=1034:5379789104545874",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.douban.com%2Fnote%2F875150898%2F%3Ffrom%3Dauthor": "https://m.douban.com/note/875150898?from=author",
+  "http://t.cn/AX82XsRd": "https://m.douban.com/note/875150898?from=author",
+  "https://m.douban.com/note/875150898": "https://m.douban.com/note/875150898?from=author",
+  "https://m.douban.com/note/875150898/": "https://m.douban.com/note/875150898?from=author"
  }
 }

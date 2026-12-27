@@ -876,6 +876,45 @@
    "sinaurl": "https://m.douban.com/note/875150898",
    "hits": 7,
    "last_seen_at": "2026-12-27 01:17:03"
+  },
+  "http://t.cn/AX8yOOny": {
+   "first_parsed_at": "2026-12-27 14:44:27",
+   "last_parsed_at": "2026-12-27 14:44:27",
+   "url": "http://t.cn/AX8yOOny",
+   "title": "留言配图（@youngwe 在卢麒元帖下的留言配图「图片转发」，豆瓣日记《简评许倬云》页面截图）",
+   "author": "youngwe",
+   "date": "2026-12-27",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc ; show text href sinaurl -> https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg (1271x1608，豆瓣日记《简评许倬云》手机截图，作者闲云 2025-08-15 09:21:16 四川)；源帖 5380746049227456",
+   "sinaurl": "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc",
+   "hits": 1,
+   "last_seen_at": "2026-12-27 14:44:27"
+  },
+  "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc": {
+   "first_parsed_at": "2026-12-27 14:44:27",
+   "last_parsed_at": "2026-12-27 14:44:27",
+   "url": "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc",
+   "title": "留言配图（@youngwe 在卢麒元帖下的留言配图「图片转发」，豆瓣日记《简评许倬云》页面截图）",
+   "author": "youngwe",
+   "date": "2026-12-27",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc ; show text href sinaurl -> https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg (1271x1608，豆瓣日记《简评许倬云》手机截图，作者闲云 2025-08-15 09:21:16 四川)；源帖 5380746049227456",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-27 14:44:27"
+  },
+  "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg": {
+   "first_parsed_at": "2026-12-27 14:44:27",
+   "last_parsed_at": "2026-12-27 14:44:27",
+   "url": "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
+   "title": "留言配图（@youngwe 在卢麒元帖下的留言配图「图片转发」，豆瓣日记《简评许倬云》页面截图）",
+   "author": "youngwe",
+   "date": "2026-12-27",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc ; show text href sinaurl -> https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg (1271x1608，豆瓣日记《简评许倬云》手机截图，作者闲云 2025-08-15 09:21:16 四川)；源帖 5380746049227456",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-27 14:44:27"
   }
  },
  "aliases": {
@@ -958,6 +997,8 @@
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.douban.com%2Fnote%2F875150898%2F%3Ffrom%3Dauthor": "https://m.douban.com/note/875150898?from=author",
   "http://t.cn/AX82XsRd": "https://m.douban.com/note/875150898?from=author",
   "https://m.douban.com/note/875150898": "https://m.douban.com/note/875150898?from=author",
-  "https://m.douban.com/note/875150898/": "https://m.douban.com/note/875150898?from=author"
+  "https://m.douban.com/note/875150898/": "https://m.douban.com/note/875150898?from=author",
+  "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc": "http://t.cn/AX8yOOny",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg": "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg"
  }
 }

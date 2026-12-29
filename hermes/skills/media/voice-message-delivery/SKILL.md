@@ -170,6 +170,8 @@ edge-tts --text "播报内容" --voice zh-CN-XiaoxiaoNeural --write-media /tmp/o
 
 **⚠️ 稿文件尾部换行坑（2026-12-21 cron 实测）**：`edge-tts --text "$(cat 稿文件)"` 若文件以 `\n` 结尾，连续两次均报 `NoAudioReceived: No audio was received`（同刻短文本测试正常＝服务可用，非 403）；用 `tr -d '\n' < 稿文件` 去掉换行后同一稿一次成功（466 字 → 106.4s / 638KB）。结论：edge-tts 传参前先 `tr -d '\n'`，勿直接 `$(cat)` 带尾换行的文件。（2026-12-22 cron 实测：无尾换行的 84 字稿仍偶发 `NoAudioReceived`——同刻短文本正常、原样重试一次即成功（119KB/19.9s）；故先去尾换行，若仍报该错则原样重试 1 次再判失败。）
 
+**（2026-12-29 10:13 cron 实测）**：第1级 win_tts exit 2（Host-Only 未挂载）、第2级 MeloTTS 仍缺 bert-base-japanese-v3 后，edge-tts CLI 内联 `--text "…"` 同一稿连续两次 `NoAudioReceived`（输出 0 字节；同刻短文本测试正常 9KB＝服务可用）→ 改 `--text "$(tr -d '\n' < 稿文件)"` 第三次成功（76.9KB / 12.8s）。内联 --text 报 NoAudioReceived 先别判死：落稿文件改 `$(tr -d '\n' < 文件)` 再试一次。
+
 输出为 MP3 格式，QQ Bot 同样支持 MEDIA 内联投递。如需 WAV 格式可加 `ffmpeg` 转码：
 ```bash
 edge-tts --text "播报内容" --voice zh-CN-XiaoxiaoNeural --write-media /tmp/output.mp3

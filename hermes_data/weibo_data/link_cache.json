@@ -915,6 +915,19 @@
    "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
    "hits": 1,
    "last_seen_at": "2026-12-27 14:44:27"
+  },
+  "https://weixin.qq.com/sph/ATTjWW1hpF": {
+   "first_parsed_at": "2026-12-30 10:39:34",
+   "last_parsed_at": "2026-12-30 10:39:34",
+   "url": "https://weixin.qq.com/sph/ATTjWW1hpF",
+   "title": "卢麒元锐评：古巴上空的烟花，是川普送给民主党的见面礼——用战争阻止党争；用混乱代替清算",
+   "author": "勤思堂",
+   "date": "2026-12-29",
+   "kind": "wechat_channels",
+   "extra": "互动(2026-12-30 10:40抓取)：大拇指27/转发26/爱心12/评论1；视频发布于2026-12-29 19:12（createtime 1798542767）；源帖 5381772298950070；无话题标签、无地点字段",
+   "sinaurl": "https://channels.weixin.qq.com/finder-preview/pages/sph?id=ATTjWW1hpF",
+   "hits": 3,
+   "last_seen_at": "2026-12-30 10:39:34"
   }
  },
  "aliases": {
@@ -999,6 +1012,8 @@
   "https://m.douban.com/note/875150898": "https://m.douban.com/note/875150898?from=author",
   "https://m.douban.com/note/875150898/": "https://m.douban.com/note/875150898?from=author",
   "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc": "http://t.cn/AX8yOOny",
-  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg": "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg"
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg": "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fweixin.qq.com%2Fsph%2FATTjWW1hpF": "https://weixin.qq.com/sph/ATTjWW1hpF",
+  "https://channels.weixin.qq.com/finder-preview/pages/sph?id=ATTjWW1hpF": "https://weixin.qq.com/sph/ATTjWW1hpF"
  }
 }

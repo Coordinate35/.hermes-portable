@@ -928,6 +928,97 @@
    "sinaurl": "https://channels.weixin.qq.com/finder-preview/pages/sph?id=ATTjWW1hpF",
    "hits": 3,
    "last_seen_at": "2026-12-30 10:39:34"
+  },
+  "https://video.weibo.com/show?fid=1034:5381839788113970": {
+   "first_parsed_at": "2026-12-31 09:37:37",
+   "last_parsed_at": "2026-12-31 09:37:37",
+   "url": "https://video.weibo.com/show?fid=1034:5381839788113970",
+   "title": "习语丨#新年贺词里这些话语温暖人心#",
+   "author": "人民日报",
+   "date": "2026-12-30",
+   "kind": "weibo_video",
+   "extra": "转发对象 @人民日报 12-30 15:03:10 帖内视频（page_title「人民日报的微博视频」，标题「习语丨#新年贺词里这些话语温暖人心#」）；时长 74.3 秒、播放 36 万次；t.cn→video.weibo.com→h5.video.weibo.com（均 HTTP 200）",
+   "sinaurl": "http://t.cn/AX8iNict",
+   "hits": 5,
+   "last_seen_at": "2026-12-31 09:37:42"
+  },
+  "https://video.weibo.com/show?fid=1034:5381432789631072": {
+   "first_parsed_at": "2026-12-31 10:19:08",
+   "last_parsed_at": "2026-12-31 10:19:08",
+   "url": "https://video.weibo.com/show?fid=1034:5381432789631072",
+   "title": "安娜档案馆之死与Anthropic巴拿马计划，AI时代的数字圈地",
+   "author": "智械岛",
+   "date": "2026-12-29 13:05:10",
+   "kind": "weibo_video",
+   "extra": "智械岛 5381448257246046 微博视频号视频卡；时长 136.348s（2分16秒）、播放 4105次；video.weibo.com→h5.video.weibo.com HTTP 200；2026-12-31 卢麒元附评论转发（5382129522574508）时解析",
+   "sinaurl": "http://t.cn/AX8ffSI8",
+   "hits": 2,
+   "last_seen_at": "2026-12-31 10:19:08"
+  },
+  "https://h5.video.weibo.com/show/1034:5381432789631072": {
+   "first_parsed_at": "2026-12-31 10:19:08",
+   "last_parsed_at": "2026-12-31 10:19:08",
+   "url": "https://h5.video.weibo.com/show/1034:5381432789631072",
+   "title": "安娜档案馆之死与Anthropic巴拿马计划，AI时代的数字圈地",
+   "author": "智械岛",
+   "date": "2026-12-29 13:05:10",
+   "kind": "weibo_video",
+   "extra": "智械岛 5381448257246046 微博视频号视频卡；时长 136.348s（2分16秒）、播放 4105次；video.weibo.com→h5.video.weibo.com HTTP 200；2026-12-31 卢麒元附评论转发（5382129522574508）时解析",
+   "sinaurl": "https://video.weibo.com/show?fid=1034%3A5381432789631072&launchid=10000360-page_H5",
+   "hits": 2,
+   "last_seen_at": "2026-12-31 10:19:08"
+  },
+  "http://t.cn/AX8ott5Z": {
+   "first_parsed_at": "2026-12-31 12:47:59",
+   "last_parsed_at": "2026-12-31 12:47:59",
+   "url": "http://t.cn/AX8ott5Z",
+   "title": "留言配图（@Wnn白羊座 在卢麒元帖下的留言配图「查看图片」：金麒麟奖杯照片）",
+   "author": "Wnn白羊座",
+   "date": "2026-12-31",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg (4284x5712，第三届金麒麟全国百强最佳投资顾问奖杯照片，杯身刻「长江证券 王诺南」，主办新浪财经/银华基金)；源帖 5382167040365483",
+   "sinaurl": "https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773",
+   "hits": 1,
+   "last_seen_at": "2026-12-31 12:47:59"
+  },
+  "https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773": {
+   "first_parsed_at": "2026-12-31 12:47:59",
+   "last_parsed_at": "2026-12-31 12:47:59",
+   "url": "https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773",
+   "title": "留言配图（@Wnn白羊座 在卢麒元帖下的留言配图「查看图片」：金麒麟奖杯照片）",
+   "author": "Wnn白羊座",
+   "date": "2026-12-31",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg (4284x5712，第三届金麒麟全国百强最佳投资顾问奖杯照片，杯身刻「长江证券 王诺南」，主办新浪财经/银华基金)；源帖 5382167040365483",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2Fc48c90d5gy1ikjxngb57tj23b04eo7wj.jpg",
+   "hits": 1,
+   "last_seen_at": "2026-12-31 12:47:59"
+  },
+  "https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg": {
+   "first_parsed_at": "2026-12-31 12:47:59",
+   "last_parsed_at": "2026-12-31 12:47:59",
+   "url": "https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg",
+   "title": "留言配图（@Wnn白羊座 在卢麒元帖下的留言配图「查看图片」：金麒麟奖杯照片）",
+   "author": "Wnn白羊座",
+   "date": "2026-12-31",
+   "kind": "weibo_compic",
+   "extra": "t.cn 302 -> https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773 ; show text href sinaurl -> https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg (4284x5712，第三届金麒麟全国百强最佳投资顾问奖杯照片，杯身刻「长江证券 王诺南」，主办新浪财经/银华基金)；源帖 5382167040365483",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2Fc48c90d5gy1ikjxngb57tj23b04eo7wj.jpg",
+   "hits": 2,
+   "last_seen_at": "2026-12-31 12:47:59"
+  },
+  "https://m.toutiao.com/video/7721866814937973284": {
+   "first_parsed_at": "2026-12-31 16:13:18",
+   "last_parsed_at": "2026-12-31 16:13:18",
+   "url": "https://m.toutiao.com/video/7721866814937973284",
+   "title": "卢麒元：教科书里不讲的3个经济学原理，越早知道越清醒 - 今日头条",
+   "author": "于集市感受热闹的居民",
+   "date": "2026-12-22T08:17:43+08:00",
+   "kind": "toutiao_video",
+   "extra": "时长PT24M51S；标题核验一致（og:title 同）；源帖 5382218668313719（卢麒元 2026-12-31 16:06:30 分享）；requests 直连移动端 UA HTTP 200 ~40KB",
+   "sinaurl": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7721866814937973284%2F%3Fapp%3Dnews_article%26category_new%3Dtt_video_immerse%26module_name%3DiOS_tt_others%26req_id_new%3D202612311555243F28A4D538B66A1644CA%26share_did%3DMS4wLjACAAAASYSv1GDzBdv7GHB2IVunbUSnH2gaNDk6ASbDcb2HplBTSAVcx5-U0f2sKxQjkB_r%26share_token%3Dd65b6c95-04f0-11f2-a828-18d0e1c064b7%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26timestamp%3D1798704283%26tt_from%3Dweixin%26upstream_biz%3DiOS_wechat%26utm_campaign%3Dclient_share%26utm_medium%3Dtoutiao_ios%26utm_source%3Dweixin%26wxshare_count%3D1",
+   "hits": 1,
+   "last_seen_at": "2026-12-31 16:13:18"
   }
  },
  "aliases": {
@@ -1014,6 +1105,13 @@
   "https://photo.weibo.com/h5/repost/reppic_id/1022:230796daf6c4632a666ca89b7850c0f82fafbc": "http://t.cn/AX8yOOny",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx4.sinaimg.cn%2Flarge%2F543672c7ly1ikfcnqcjnyj20zb18oe81.jpg": "https://wx4.sinaimg.cn/large/543672c7ly1ikfcnqcjnyj20zb18oe81.jpg",
   "https://weibo.cn/sinaurl?u=https%3A%2F%2Fweixin.qq.com%2Fsph%2FATTjWW1hpF": "https://weixin.qq.com/sph/ATTjWW1hpF",
-  "https://channels.weixin.qq.com/finder-preview/pages/sph?id=ATTjWW1hpF": "https://weixin.qq.com/sph/ATTjWW1hpF"
+  "https://channels.weixin.qq.com/finder-preview/pages/sph?id=ATTjWW1hpF": "https://weixin.qq.com/sph/ATTjWW1hpF",
+  "http://t.cn/AX8iNict": "https://video.weibo.com/show?fid=1034:5381839788113970",
+  "https://h5.video.weibo.com/show/1034:5381839788113970": "https://video.weibo.com/show?fid=1034:5381839788113970",
+  "http://t.cn/AX8ffSI8": "https://video.weibo.com/show?fid=1034:5381432789631072",
+  "https://video.weibo.com/show?fid=1034%3A5381432789631072&launchid=10000360-page_H5": "https://h5.video.weibo.com/show/1034:5381432789631072",
+  "https://photo.weibo.com/h5/comment/compic_id/1022:2329755382160429354773": "http://t.cn/AX8ott5Z",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2Fc48c90d5gy1ikjxngb57tj23b04eo7wj.jpg": "https://wx2.sinaimg.cn/large/c48c90d5gy1ikjxngb57tj23b04eo7wj.jpg",
+  "https://weibo.cn/sinaurl?u=https%3A%2F%2Fm.toutiao.com%2Fvideo%2F7721866814937973284%2F%3Fapp%3Dnews_article%26category_new%3Dtt_video_immerse%26module_name%3DiOS_tt_others%26req_id_new%3D202612311555243F28A4D538B66A1644CA%26share_did%3DMS4wLjACAAAASYSv1GDzBdv7GHB2IVunbUSnH2gaNDk6ASbDcb2HplBTSAVcx5-U0f2sKxQjkB_r%26share_token%3Dd65b6c95-04f0-11f2-a828-18d0e1c064b7%26share_uid%3DMS4wLjABAAAAoWyD6uQCuroE-OroTONhnwUChTK5VCE6jkpoTPvynkinCPCJDZD6MYJ8QKLmpg8L%26timestamp%3D1798704283%26tt_from%3Dweixin%26upstream_biz%3DiOS_wechat%26utm_campaign%3Dclient_share%26utm_medium%3Dtoutiao_ios%26utm_source%3Dweixin%26wxshare_count%3D1": "https://m.toutiao.com/video/7721866814937973284"
  }
 }

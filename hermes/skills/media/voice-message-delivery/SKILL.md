@@ -170,7 +170,7 @@ edge-tts --text "播报内容" --voice zh-CN-XiaoxiaoNeural --write-media /tmp/o
 
 **⚠️ 稿文件尾部换行坑（2026-12-21 cron 实测）**：`edge-tts --text "$(cat 稿文件)"` 若文件以 `\n` 结尾，连续两次均报 `NoAudioReceived: No audio was received`（同刻短文本测试正常＝服务可用，非 403）；用 `tr -d '\n' < 稿文件` 去掉换行后同一稿一次成功（466 字 → 106.4s / 638KB）。结论：edge-tts 传参前先 `tr -d '\n'`，勿直接 `$(cat)` 带尾换行的文件。（2026-12-22 cron 实测：无尾换行的 84 字稿仍偶发 `NoAudioReceived`——同刻短文本正常、原样重试一次即成功（119KB/19.9s）；故先去尾换行，若仍报该错则原样重试 1 次再判失败。）
 
-**（2026-12-29 10:13 cron 实测）**：第1级 win_tts exit 2（Host-Only 未挂载）、第2级 MeloTTS 仍缺 bert-base-japanese-v3 后，edge-tts CLI 内联 `--text "…"` 同一稿连续两次 `NoAudioReceived`（输出 0 字节；同刻短文本测试正常 9KB＝服务可用）→ 改 `--text "$(tr -d '\n' < 稿文件)"` 第三次成功（76.9KB / 12.8s）。内联 --text 报 NoAudioReceived 先别判死：落稿文件改 `$(tr -d '\n' < 文件)` 再试一次。
+**（2026-12-29 10:13 cron 实测）**：第1级 win_tts exit 2（Host-Only 未挂载）、第2级 MeloTTS 仍缺 bert-base-japanese-v3 后，edge-tts CLI 内联 `--text "…"` 同一稿连续两次 `NoAudioReceived`（输出 0 字节；同刻短文本测试正常 9KB＝服务可用）→ 改 `--text "$(tr -d '\n' < 稿文件)"` 第三次成功（76.9KB / 12.8s）。内联 --text 报 NoAudioReceived 先别判死：落稿文件改 `$(tr -d '\n' < 文件)` 再试一次。**（2026-12-31 09:40 cron 实测）**：NoAudioReceived 属**随机抖动非内容过滤**——322 字稿整稿连败 3 次（`-t`/`-f`/`$(tr)` 均 0 字节），同刻逐句探针 8 句中 4 句成功、且失败句重试即过；处置：按句切两段各自合成（a 一次过 249KB；b 首败、重试成功 193KB）→ `ffmpeg -f concat -safe 0 -i list.txt -c copy` ＋转 wav，得 73.85s/3.54MB 交付。整稿 NoAudioReceived ≠ 内容敏感，分段＋逐段重试＋concat 可收敛。**（2026-12-31 16:44 cron 实测）**：`zh-CN-XiaoxiaoNeural` 持续 NoAudioReceived（整稿×2、分段×1、10 字短句探针亦 0 字节＝**voice 级故障**非抖动）——换 **zh-CN-XiaoyiNeural** 同稿两段均一次成功（270KB/278KB → ffmpeg concat 91.4s）；`zh-CN-YunxiNeural` 探针亦可用。判据：短句探针若同 voice 也 0 字节 → 立即换 voice（XiaoyiNeural/YunxiNeural），勿对原 voice 反复重试。
 
 输出为 MP3 格式，QQ Bot 同样支持 MEDIA 内联投递。如需 WAV 格式可加 `ffmpeg` 转码：
 ```bash
@@ -188,7 +188,7 @@ cd ~/hermes_data/piper && cat /tmp/voice_text.txt | ./.venv/bin/piper --model mo
 
 实测 430 字中文约 62s、2.7MB WAV，合成 1s 内完成；交付时须在标注行说明是备用引擎（如「🎙️ 语音由本地 Piper 生成（三级链全挂：…）」），不得冒领第 1/2/3 级。**⚠️ 必须加 `PYTHONPATH=` 前缀**（`PYTHONPATH= ./.venv/bin/piper …`）：Hermes 终端注入的 PYTHONPATH 指向 3.14 包，不置空时 piper 的 numpy C 扩展 import 即报 `No module named 'numpy._core._multiarray_umath'`（2026-12-23 实测；同轮 182 字 39.8s/1.76MB 一次成功）。
 
-**第 1 级失败先查网卡而非服务**：`ip -br addr` 若只见 `enp0s3 NAT`、无 `192.168.56.x`，说明 VirtualBox Host-Only 网卡未挂载（非 Windows 服务问题，重启 VM/重配网卡前该级必失败）；此时也无需再用任何方式访问 192.168.56.1（安全扫描会拦）。MeloTTS 报 `outgoing traffic has been disabled`/`bert-base-japanese-v3` 系离线模式＋缺缓存，非网络问题。
+**第 1 级失败先查网卡而非服务**：`ip -br addr` 若只见 `enp0s3 NAT`、无 `192.168.56.x`，说明 VirtualBox Host-Only 网卡未挂载（非 Windows 服务问题，重启 VM/重配网卡前该级必失败）；此时也无需再用任何方式访问 192.168.56.1（安全扫描会拦）。⚠️ 2026-12-31 21:21 cron 实测反例：`ip -br addr` 仅 lo＋enp0s3（10.0.2.15）、`ip route` 无 192.168.56.0/24 路由，win_tts 却 HTTP=200 一次成功（5.83MB／91.1s）——网卡列表缺失≠该级必失败，一律以 win_tts exit code 为准、按链先试，勿凭网卡预判跳过第 1 级。MeloTTS 报 `outgoing traffic has been disabled`/`bert-base-japanese-v3` 系离线模式＋缺缓存，非网络问题。
 
 ## 平台感知消息规则（QQ Bot）
 

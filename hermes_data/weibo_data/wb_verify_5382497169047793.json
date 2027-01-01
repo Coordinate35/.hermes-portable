@@ -1,0 +1,24 @@
+{
+ "id": "5382497169047793",
+ "created_at": "Fri Jan 01 10:33:09 +0800 2027",
+ "source": "华为Mate XT 非凡大师",
+ "repost_type": 3,
+ "isLongText": false,
+ "raw_text": "转发微博",
+ "text_stripped": "转发微博",
+ "hrefs": [],
+ "pic_num": 0,
+ "comments_count": 9,
+ "reposts_count": 5,
+ "attitudes_count": 34,
+ "pc_longtext": "",
+ "retweeted_status": {
+  "id": "5382496009062594",
+  "user": "卢麒元",
+  "created_at": "Fri Jan 01 10:28:33 +0800 2027",
+  "isLongText": false,
+  "raw_text": null,
+  "text_stripped": "喜迎新年，羊羊好。 ",
+  "pic_num": 1
+ }
+}
